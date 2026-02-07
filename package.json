@@ -1,0 +1,11 @@
+{
+  "name": "multiclient-platform",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:api": "cd apps/api && npm run start:dev",
+    "dev:web": "cd apps/web && npm run dev",
+    "seed": "cd apps/api && npm run seed",
+    "worker": "cd apps/api && npm run worker"
+  }
+}
